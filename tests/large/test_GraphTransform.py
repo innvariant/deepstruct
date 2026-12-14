@@ -102,7 +102,7 @@ def test_generate_structure_on_large_maskeddeepffn_success():
     structure = functor.transform(model)
     time_transform_end = time.time()
     print(
-        f"Took {round(time_transform_end-time_transform_start, 4)} to transform large structure."
+        f"Took {round(time_transform_end - time_transform_start, 4)} to transform large structure."
     )
 
     # Assert
